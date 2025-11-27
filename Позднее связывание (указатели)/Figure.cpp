@@ -17,12 +17,12 @@ void Figure::SetDimension(const double value1, const double value2,const double 
 }
 
 
-void Figure::ShowArea() const
-{
-    cout << "Value is undefined" << endl;
-}
+//void Figure::ShowArea() const
+//{
+//    cout << "Value is undefined" << endl;
+//}
 
-void Figure::ShowLength() const
-{
-    cout << "Value is undefined" << endl;
-}
+//void Figure::ShowLength() const
+//{
+//    cout << "Value is undefined" << endl;
+//}
